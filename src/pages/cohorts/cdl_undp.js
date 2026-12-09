@@ -3,6 +3,7 @@ import styled from 'styled-components';
 import ApplyForm from '../../components/cohort/ApplyForm';
 import { UNDP } from '../../components/cohort/config';
 import { UNDP_SECTIONS } from '../../components/cohort/questions';
+import { UNDP_FAQ, UNDP_FAQ_INTRO } from '../../components/cohort/undp-faq';
 import {
   C,
   deadlineText,
@@ -123,6 +124,18 @@ const outcomes = [
   'Identify practical opportunities to improve organisational workflows and share learning with colleagues',
   'Assess their progress and identify priorities for continued learning and adoption'
 ];
+
+// Turns email addresses in a FAQ answer into mailto links.
+const withEmailLinks = (text) =>
+  text.split(/([\w.+-]+@[\w-]+\.[\w.-]+[\w-])/).map((part, i) =>
+    i % 2 ? (
+      <a key={part} href={`mailto:${part}`}>
+        {part}
+      </a>
+    ) : (
+      part
+    )
+  );
 
 // Opens the phone's share sheet; on desktop, copies the link instead.
 const ShareButton = () => {
@@ -465,6 +478,25 @@ const UndpCohortPage = () => {
           ))}
       </Section>
 
+      <Section id="faq" narrow>
+        <h2>Frequently asked questions</h2>
+        <p>{UNDP_FAQ_INTRO}</p>
+        {UNDP_FAQ.map((group, g) => (
+          <FaqGroup key={group.title}>
+            <h3>{group.title}</h3>
+            {group.items.map(([question, answer], i) => {
+              const id = `faq-${g}-${i}`;
+              return (
+                <details key={id} data-reveal={id} className={shown.includes(id) ? 'in' : ''}>
+                  <summary>{question}</summary>
+                  <p>{withEmailLinks(answer)}</p>
+                </details>
+              );
+            })}
+          </FaqGroup>
+        ))}
+      </Section>
+
       <Footer partner={{ name: 'UNDP India', logo: undpLogo, url: 'https://www.undp.org/india', height: 72 }} />
     </Page>
   );
@@ -519,4 +551,61 @@ const ToolIcon = styled.span`
   border-radius: 50%;
   background: #fde8e4;
   color: ${C.coralDark};
+`;
+
+// Expandable cards in the style of the page's tool cards: white, 20px radius, soft shadow, coral-tint badge.
+// They fade up as they scroll in (same timing as the journey steps) and lift on hover; + turns into a cross when open.
+const FaqGroup = styled.div`
+  h3 { margin-top: 2rem; }
+  details {
+    background: #fff;
+    border-radius: 20px;
+    margin: 0 0 16px;
+    box-shadow: 0 4px 24px rgba(11, 56, 101, 0.06);
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.5s, transform 0.5s, box-shadow 0.2s;
+  }
+  details.in { opacity: 1; transform: none; }
+  details.in:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(11, 56, 101, 0.16); transition: opacity 0.5s, transform 0.2s, box-shadow 0.2s; }
+  details[open].in:hover { transform: none; }
+  summary {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px 24px;
+    font-weight: 600;
+    line-height: 1.45;
+    color: ${C.navy};
+    cursor: pointer;
+    list-style: none;
+    border-radius: 20px;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: '+';
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #fde8e4;
+    color: ${C.coralDark};
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1;
+    transition: transform 0.2s;
+  }
+  details[open] summary::after { transform: rotate(45deg); }
+  summary:focus-visible { outline: 3px solid ${C.blue}; outline-offset: 2px; }
+  details p { margin: 0; padding: 0 24px 22px; }
+  details[open] p { animation: faq-open 0.25s ease-out; }
+  @keyframes faq-open { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) {
+    details, details.in:hover { opacity: 1; transform: none; transition: none; }
+    summary::after { transition: none; }
+    details[open] p { animation: none; }
+  }
 `;
