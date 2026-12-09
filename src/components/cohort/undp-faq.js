@@ -7,7 +7,7 @@ export const UNDP_FAQ = [
     title: 'About the programme',
     items: [
       [
-        'What is the AI and Digital Capacity Building programme for CSOs?',
+        'What is the AI & Digital Skills for CSOs programme?',
         'The programme is an initiative by CivicDataLab (CDL), in partnership with UNDP India, to strengthen the practical AI and digital capabilities of civil society organisations. It is designed to help participants apply relevant tools to their organisational workflows and programme work.'
       ],
       [
@@ -34,7 +34,7 @@ export const UNDP_FAQ = [
       ],
       [
         'Can a private limited company apply?',
-        'The programme is designed for civil society organisations. Private limited companies are not eligible. Organisations with this registration structure should contact the programme team at aicohorts@civicdatalab.in to confirm their eligibility.'
+        'The programme is designed for civil society organisations. Private limited companies are not eligible. Organisations with this registration structure should contact the programme team at dpg@civicdatalab.in to confirm their eligibility.'
       ]
     ]
   },
@@ -93,11 +93,11 @@ export const UNDP_FAQ = [
     items: [
       [
         'Will participants work on real organisational challenges during the programme?',
-        'The cohort will introduce practical tools and applications across the programme’s focus areas, which participants can use to address organisational needs. The webinar did not confirm that each participant would receive dedicated support to develop and implement an AI solution as part of this cohort.'
+        'The cohort will introduce practical tools and applications across the programme’s focus areas, which participants can use to address organisational needs.'
       ],
       [
         'Will there be support for developing or piloting AI-based solutions after the cohort?',
-        'CivicDataLab runs other programmes that may support AI pilots through more immersive engagement. Organisations with a specific use case can write to aicohorts@civicdatalab.in. The team can review the use case and arrange a discussion where relevant.'
+        'CivicDataLab runs other programmes that may support AI pilots through more immersive engagement. Organisations with a specific use case can write to dpg@civicdatalab.in. The team can review the use case and arrange a discussion where relevant.'
       ]
     ]
   }
