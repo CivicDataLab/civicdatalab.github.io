@@ -454,9 +454,41 @@ collections:
           - { label: "Link", name: "link", widget: "string" }
           - { label: "Type", name: "type", widget: "select", options: ["Doc", "Video", "Blog", "Report"] }
 
+  # ─── EVENTS: MOUS ────────────────────────────────────────────────────────────
+  # MoUs live in content/events/mous/ and appear under the "MoUs" tab. The two
+  # earlier MoUs were moved here from content/events/; their old URLs redirect
+  # via createRedirect in gatsby-node.js.
+  - label: "Events: MoUs"
+    name: "events_mous"
+    folder: "content/events/mous"
+    path: "{{slug}}/index"
+    create: true
+    format: frontmatter
+    extension: md
+    identifier_field: name
+    summary: "{{name}}"
+    filter: { field: "type", value: "eventdetail" }
+    fields:
+      - { label: "Event Name", name: "name", widget: "string" }
+      - { label: "Summary", name: "summary", widget: "markdown", required: false, buttons: ["bold", "italic", "link", "bulleted-list", "numbered-list"], editor_components: [], hint: "Select text and use the link button to add a hyperlink." }
+      - { label: "Context", name: "context", widget: "markdown", required: false, buttons: ["bold", "italic", "link", "bulleted-list", "numbered-list"], editor_components: [], hint: "Select text and use the link button to add a hyperlink." }
+      - { label: "Date Signed", name: "date", widget: "string", required: false, hint: "YYYY-MM-DD — MoUs are listed newest first." }
+      - { label: "Event Type", name: "eventtype", widget: "hidden", default: "MoUs" }
+      - { label: "Banner Image", name: "image", widget: "image", required: false, hint: "JPG, PNG or WebP only (no GIF/SVG). Keep it under 500 KB; larger files fail to save." }
+      - { label: "Platform Link", name: "url", widget: "string", required: false, hint: "e.g. drr.civicdatalab.in — shown as \"Explore the platform\"." }
+      - { label: "Type", name: "type", widget: "hidden", default: "eventdetail" }
+      - label: "Resources"
+        name: "resources"
+        widget: "list"
+        required: false
+        fields:
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Link", name: "link", widget: "string" }
+          - { label: "Type", name: "type", widget: "select", options: ["Doc", "Video", "Blog", "Report", "Article"] }
+
   # ─── EVENTS: STANDALONE (no category) ────────────────────────────────────────
   # Catches event cards created directly under content/events/ without a
-  # category folder — e.g. content/events/osdma-civicdatalab-mou/. Scoped one
+  # category folder — e.g. content/events/financing-resilience-…/. Scoped one
   # level deep from content/events itself, so it correctly skips the category
   # folders (their own index.md is type: eventtype, filtered out here) and
   # never reaches into their nested per-event entries.
