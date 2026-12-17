@@ -48,7 +48,7 @@ resources:
       launch coastal resilience data project"
     link: https://sustainabilityonline.net/news/sustainabilityonline-the-sustainability-brief-2-september-2026-2/
     type: Blog
-  - link: https://civicdatalab.in/events/osdma-civicdatalab-mou/
+  - link: https://civicdatalab.in/events/mous/osdma-civicdatalab-mou/
     title: OSDMA and CivicDataLab Sign Multi-Year MoU to Strengthen Risk-Informed
       and Data-Driven Disaster Risk Reduction in Odisha
     type: Blog

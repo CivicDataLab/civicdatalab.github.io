@@ -21,5 +21,6 @@ context: >-
 
   The collaboration will further explore opportunities to strengthen climate adaptation and resilience through technical advisory support on green public finance and budgeting frameworks for relevant projects. It will also support the broader institutional ecosystem housed within the Directorate of Town and Country Planning (DTCP), including the Assam Urban Knowledge Hub (AUKH), the GIS GeoHub, and the Assam Climate Centre for Cities under the CITIIS programme.
 image: cdl-x-tnp.jpeg
+eventtype: MoUs
 type: eventdetail
 ---

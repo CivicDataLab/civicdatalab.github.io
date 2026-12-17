@@ -21,7 +21,11 @@ exports.onCreateNode = ({ node, getNode, actions }) => {
 };
 
 exports.createPages = async ({ graphql, actions }) => {
-  const { createPage } = actions;
+  const { createPage, createRedirect } = actions;
+
+  // The two MoUs moved under /events/mous/; keep their old shared links working.
+  createRedirect({ fromPath: '/events/osdma-civicdatalab-mou/', toPath: '/events/mous/osdma-civicdatalab-mou/', redirectInBrowser: true, isPermanent: true });
+  createRedirect({ fromPath: '/events/mou-signed-between-directorate-of-town-and-country-planning-dtcp-assam-under-the-department-of-housing-and-urban-affairs-government-of-assam-civicdatalab/', toPath: '/events/mous/dtcp-assam-mou/', redirectInBrowser: true, isPermanent: true });
   const memberResults = await graphql(`
     query {
       allMarkdownRemark(filter: { fileAbsolutePath: { regex: "/team/" } }) {
