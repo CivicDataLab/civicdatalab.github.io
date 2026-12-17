@@ -457,7 +457,7 @@ collections:
   # ─── EVENTS: MOUS ────────────────────────────────────────────────────────────
   # MoUs live in content/events/mous/ and appear under the "MoUs" tab. The two
   # earlier MoUs were moved here from content/events/; their old URLs redirect
-  # via static/events/<old-slug>/index.html, so keep those files.
+  # via createRedirect in gatsby-node.js.
   - label: "Events: MoUs"
     name: "events_mous"
     folder: "content/events/mous"
