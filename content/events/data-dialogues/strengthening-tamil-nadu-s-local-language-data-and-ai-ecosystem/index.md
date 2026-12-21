@@ -16,7 +16,7 @@ context: >-
   inclusive and locally relevant language technologies for Tamil Nadu.
 
 
-  The discussion brought together experts from research, academia and technology institutions, including Prof. **Balaraman Ravindran**, **Dr. Sangeetha K**, **BalaKrishnan A**, Dr. **Sobha L (Lalitha Devi)**, Dr. **Srikanth Reddy** and Dr. **Tanima Bagchi**, representing organisations such as the **Indian Institute of Technology Madras**, **Tamil Nadu e-Governance Agency**, **EkStep Foundation**, **AU-KBC Research Centre**, **M S Swaminathan Research Foundation** and **Shiv Nadar University Chennai**.
+  The discussion brought together experts from research, academia and technology institutions, including **Prof. Balaraman Ravindran**, **Dr. Sangeetha K**, **BalaKrishnan A**, **Dr. Sobha L (Lalitha Devi)**, **Dr. Srikanth Reddy** and **Dr. Tanima Bagchi**, representing organisations such as the **Indian Institute of Technology Madras**, **Tamil Nadu e-Governance Agency**, **EkStep Foundation**, **AU-KBC Research Centre**, **M S Swaminathan Research Foundation** and **Shiv Nadar University Chennai**.
 eventtype: Data Dialogues
 type: eventdetail
 ---
