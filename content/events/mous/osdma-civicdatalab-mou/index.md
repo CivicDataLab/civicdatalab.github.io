@@ -21,6 +21,7 @@ context: >
 date: 2026-09-02
 image: ./OSDMA_MOU.jpg
 url: https://drr.civicdatalab.in/
+eventtype: MoUs
 type: eventdetail
 resources:
   - title: Intelligent Data Solution for Disaster Risk Reduction
