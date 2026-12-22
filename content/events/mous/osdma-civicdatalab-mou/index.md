@@ -25,7 +25,7 @@ eventtype: MoUs
 type: eventdetail
 resources:
   - title: Intelligent Data Solution for Disaster Risk Reduction
-    link: https://drr.open-contracting.in/en
+    link: https://drr.civicdataspace.in/en
     type: Doc
   - title: ANI on X (Minister’s Video) - Shri Suresh Pujari, Minister of Revenue and
       Disaster Management of Odisha
