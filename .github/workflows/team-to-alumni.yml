@@ -46,12 +46,19 @@ jobs:
               echo "content/alumnus/$slug already exists, skipping $slug."
               continue
             fi
-            for f in $(git diff --diff-filter=D --name-only HEAD^ HEAD -- "content/team/$slug/"); do
+            # Decap deletes only index.md; the photo stays behind in
+            # content/team/<slug>. Move everything the folder held before the
+            # delete, so the alumnus page keeps its image.
+            for f in $(git ls-tree -r --name-only HEAD^ -- "content/team/$slug/"); do
               dest="content/alumnus/${f#content/team/}"
               mkdir -p "$(dirname "$dest")"
               git show "HEAD^:$f" > "$dest"
+              git rm -q --ignore-unmatch "$f"
             done
           done
+
+          # Fail loudly here instead of at the deploy guard after merge.
+          node scripts/check-content-images.js
 
           git add content/alumnus
           if git diff --cached --quiet; then
