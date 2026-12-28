@@ -33,6 +33,18 @@
     </div>
     <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
     <script>
+      // Trim stray spaces around titles on every save. Partners are matched to
+      // events by exact name, so a stray space can hide a partner logo.
+      CMS.registerEventListener({
+        name: 'preSave',
+        handler: function (event) {
+          return ['name', 'title'].reduce(function (data, key) {
+            var value = data.get(key);
+            return typeof value === 'string' ? data.set(key, value.trim()) : data;
+          }, event.entry.get('data'));
+        },
+      });
+
       window.addEventListener('load', function () {
         var splash = document.getElementById('splash');
         splash.style.opacity = '0';
