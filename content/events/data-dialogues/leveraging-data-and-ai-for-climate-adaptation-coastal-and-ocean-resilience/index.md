@@ -17,5 +17,6 @@ context: >-
 
   The discussion brought together experts from research, policy and technology institutions, including **Dr. R. Nagarajan**, **Nupur Bapuly**, **Arun Manohar** and **Rishinandan Yoga P C**, representing organisations such as the **M S Swaminathan Research Foundation**, **The Nature Conservancy India**, **WRI India** and **Esri India**.
 eventtype: Data Dialogues
+image: climate-1-.jpg
 type: eventdetail
 ---
