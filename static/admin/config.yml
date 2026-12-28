@@ -353,6 +353,7 @@ collections:
       - { label: "Event Name", name: "name", widget: "string" }
       - { label: "Summary", name: "summary", widget: "markdown", required: false, buttons: ["bold", "italic", "link", "bulleted-list", "numbered-list"], editor_components: [], hint: "Select text and use the link button to add a hyperlink." }
       - { label: "Context", name: "context", widget: "markdown", required: false, buttons: ["bold", "italic", "link", "bulleted-list", "numbered-list"], editor_components: [], hint: "Select text and use the link button to add a hyperlink." }
+      - { label: "Date", name: "date", widget: "string", required: false, hint: "YYYY-MM-DD — events are listed newest first.", pattern: ["^\\d{4}-\\d{2}-\\d{2}$", "Use YYYY-MM-DD, e.g. 2026-11-19"] }
       - { label: "Event Type", name: "eventtype", widget: "hidden", default: "Data Dialogues" }
       - { label: "Banner Image", name: "image", widget: "image", required: false, hint: "JPG, PNG or WebP only (no GIF/SVG). Keep it under 500 KB; larger files fail to save." }
       - { label: "Platform Link", name: "url", widget: "string", required: false, hint: "e.g. datadialogues.civicdatalab.in — shown as \"Explore the platform\"." }
