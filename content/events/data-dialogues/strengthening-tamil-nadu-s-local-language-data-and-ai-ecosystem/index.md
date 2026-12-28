@@ -1,5 +1,5 @@
 ---
-name: "Strengthening Tamil Nadu’s Local Language Data and AI Ecosystem "
+name: Strengthening Tamil Nadu’s Local Language Data and AI Ecosystem
 summary: A roundtable discussion to strengthen Tamil Nadu’s local language data
   ecosystem, build AI-ready linguistic resources and advance inclusive language
   technologies.
@@ -17,6 +17,7 @@ context: >-
 
 
   The discussion brought together experts from research, academia and technology institutions, including **Prof. Balaraman Ravindran**, **Dr. Sangeetha K**, **BalaKrishnan A**, **Dr. Sobha L (Lalitha Devi)**, **Dr. Srikanth Reddy** and **Dr. Tanima Bagchi**, representing organisations such as the **Indian Institute of Technology Madras**, **Tamil Nadu e-Governance Agency**, **EkStep Foundation**, **AU-KBC Research Centre**, **M S Swaminathan Research Foundation** and **Shiv Nadar University Chennai**.
+date: 2026-11-19
 eventtype: Data Dialogues
 image: language-1-.jpg
 type: eventdetail
