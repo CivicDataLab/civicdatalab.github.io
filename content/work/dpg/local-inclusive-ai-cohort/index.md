@@ -18,7 +18,7 @@ solution: >-
 
 
   The focus is on improving an existing AI application or a credible pilot. Participating NGOs will own implementation, supported by mentors who help them make practical design, integration and evaluation choices.
-image: tech4dev.png
+image: tech4dev-website-banner-.png
 sector: Digital Public Goods
 type: project
 ---
