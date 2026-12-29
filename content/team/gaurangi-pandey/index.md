@@ -3,6 +3,7 @@ name: Gaurangi Pandey
 role: "Communications Fellow "
 image: gaurangi.jpg
 linkedin: https://www.linkedin.com/in/gaurangi-pandey-79025535a/
+projects: Local & Inclusive AI Cohort, AI & Digital Skills for CSOs
 ---
 Gaurangi is a Communications Fellow at CivicDataLab, working on communications and storytelling around public-interest technology, data and civic issues. Her work focuses on creating clear, accessible and engaging content for diverse audiences.
 
