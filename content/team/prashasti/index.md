@@ -13,7 +13,8 @@ accentcolor: null
 sectors: null
 projects: "Data-Driven Decision Making (DDDM) Micro-Credential Course,
   Understanding Data: Practical Foundations for Non-Tech Learners,  Coastal and
-  Ocean Resilience Data Collaborative (CORD)"
+  Ocean Resilience Data Collaborative (CORD), Local & Inclusive AI Cohort, AI &
+  Digital Skills for CSOs"
 ---
 
 Prashasti brings rich experience in strategic communication, content design, and narrative-building across the development sector. Her work intersects with domains like sustainability, education, livelihoods, and social justice, shaped by a foundation in social work spanning geriatric, correctional, and psychiatric fields. She approaches communication as a tool for centering people, meaning, and impact - amplifying voices from the margins to the mainstream.
